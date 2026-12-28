@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>파인뷰 미니게임</title>
+<meta name="description" content="16초만 버텨!, 찰칵! 도로 위 무법자, 주차의 신, 범퍼카 대소동, 계란 한 판, 온라인 자동차 고사를 한곳에서 즐기세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="파인뷰 미니게임">
+<meta property="og:description" content="설치 없이 바로 하는 자동차 게임 모음. 뭐부터 해볼까요?">
+<meta property="og:url" content="https://fine-proto.github.io/Mini_Game/">
+<meta property="og:image" content="https://fine-proto.github.io/Mini_Game/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="파인뷰 미니게임 여섯 가지 장면 모음">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1d1713;--sun:#ffd21f;--fire:#ff6a13}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--sun);color:var(--ink);font:16px/1.4 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;display:grid;align-content:center;padding:14px max(14px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-bottom))}
+h1,h2,.best{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+header{width:100%;max-width:1040px;margin:0 auto 12px;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px}
+h1{font-size:clamp(30px,8.6vw,52px)}header p{margin:0;font-weight:600}
+ul{list-style:none;width:100%;max-width:1040px;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+a{display:block;height:100%;color:inherit;text-decoration:none;background:#fff;border-radius:14px;overflow:hidden;padding-bottom:9px;box-shadow:0 5px 0 #0000002e;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .12s,box-shadow .12s}
+a:active{transform:translateY(4px);box-shadow:0 1px 0 #0000002e}a:focus-visible{outline:4px solid #1665d8;outline-offset:2px}
+.pic{position:relative;display:block;margin-bottom:7px}img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#cfe3d6}
+.best{position:absolute;right:6px;bottom:6px;background:var(--ink);color:var(--sun);border-radius:6px;padding:3px 8px;font-size:15px}.best[hidden]{display:none}
+h2,a p{padding:0 10px}h2{font-size:clamp(15.5px,4.5vw,28px);white-space:nowrap}a p{margin:1px 0 0;font-size:14px;color:#5a4f47}
+@media (max-width:359px){h2{font-size:14px;letter-spacing:-.03em;padding-inline:8px}}
+@media (min-width:700px){body{padding:20px 28px}header{margin-bottom:16px}header p{font-size:19px}ul{grid-template-columns:repeat(3,1fr);gap:22px}a{padding-bottom:16px}.pic{margin-bottom:13px}h2{font-size:clamp(20px,2.5vw,27px)}h2,a p{padding-inline:18px}a p{font-size:17px}.best{font-size:19px;right:10px;bottom:10px;padding:4px 11px}}
+@media (hover:hover){a:hover{transform:translateY(-4px);box-shadow:0 9px 0 #0000002e}}
+@media (prefers-reduced-motion:reduce){a{transition:none}}
+</style>
+</head>
+<body>
+<header><h1>파인뷰 미니게임</h1><p>뭐부터 해볼까요?</p></header>
+<main><ul>
+  <li><a href="https://fine-proto.github.io/16seconds/"><span class="pic"><img src="16sec.jpg" alt="" width="720" height="480"></span><h2>16초만 버텨!</h2><p>카트와 문콕 막기</p></a></li>
+  <li><a href="https://fine-proto.github.io/Quick-button/"><span class="pic"><img src="quick.jpg" alt="" width="720" height="480"><b class="best" data-k="quick-best" data-u="대" hidden></b></span><h2>찰칵! 도로 위 무법자</h2><p>난폭운전 찍기</p></a></li>
+  <li><a href="https://fine-proto.github.io/GodParking/"><span class="pic"><img src="parking.jpg" alt="" width="720" height="480"><b class="best" data-k="park-best" data-u="번" hidden></b></span><h2>주차의 신</h2><p>좁은 칸에 쏙 넣기</p></a></li>
+  <li><a href="https://fine-proto.github.io/Accident-report/"><span class="pic"><img src="bumper.jpg" alt="" width="720" height="480"><b class="best" data-k="bumper-best" data-u="대" hidden></b></span><h2>범퍼카 대소동</h2><p>떼면 돌진, 풍덩!</p></a></li>
+  <li><a href="https://fine-proto.github.io/Driving-memories/"><span class="pic"><img src="egg.jpg" alt="" width="720" height="480"><b class="best" data-k="egg-best" data-u="알" hidden></b></span><h2>계란 한 판</h2><p>할머니 댁까지 배달</p></a></li>
+  <li><a href="https://fine-proto.github.io/FINE_Withdrawal/"><span class="pic"><img src="gosa.jpg" alt="" width="720" height="480"></span><h2>온라인 자동차 고사</h2><p>1분이면 부적 완성</p></a></li>
+</ul></main>
+<script>
+/* 같은 주소(fine-proto.github.io) 안에서 각 게임이 저장한 최고 기록을 보여 준다 */
+function best(){document.querySelectorAll('.best').forEach(function(b){var n=0;try{n=+localStorage.getItem(b.dataset.k)||0}catch(e){}b.hidden=!n;b.textContent='내 최고 '+n+b.dataset.u})}
+best();addEventListener('pageshow',best);
+</script>
+</body>
+</html>
